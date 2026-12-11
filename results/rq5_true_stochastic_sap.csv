@@ -1,0 +1,10 @@
+dataset,model,attack,true_sap_prune_rate,bca,asr
+Shin,EEGNet_Fusion,NPP,0.0,62.24,50.69
+Shin,EEGNet_Fusion,NPP,0.1,62.38,51.45
+Shin,EEGNet_Fusion,NPP,0.2,62.59,53.72
+Shin,EEGNet_Fusion,Sine,0.0,62.41,47.59
+Shin,EEGNet_Fusion,Sine,0.1,62.34,48.76
+Shin,EEGNet_Fusion,Sine,0.2,62.86,51.59
+Shin,EEGNet_Fusion,Ours,0.0,62.93,68.62
+Shin,EEGNet_Fusion,Ours,0.1,63.03,70.14
+Shin,EEGNet_Fusion,Ours,0.2,62.52,74.0

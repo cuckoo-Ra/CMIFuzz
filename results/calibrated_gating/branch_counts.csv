@@ -1,0 +1,5 @@
+training,selection,fused_only,optical_and_fused,already_target,total,eligible
+experiment,guided,34,33,11,78,169
+normal_training,guided,11,7,19,37,275
+experiment,random,33,24,10,67,169
+normal_training,random,10,6,17,33,275

@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw physiological datasets and large feature caches (obtain from official releases)
+data/
+external/
+*.npz
+*.mat
+*.edf
+*.gdf
+*.h5
+*.hdf5
+
+# Trained weights and generated binary figures
+*.pt
+*.pth
+*.ckpt
+figures/
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
