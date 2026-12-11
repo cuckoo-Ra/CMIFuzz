@@ -11,13 +11,14 @@ from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Rectangle
 import matplotlib.gridspec as gridspec
 
 plt.rcParams.update({
-    "font.family": "DejaVu Sans",
+    "font.family": "Times New Roman",
+    "font.serif": ["Times New Roman"],
     "font.size": 8.5,
     "pdf.fonttype": 42,
     "ps.fonttype": 42,
     "axes.spines.top": False,
     "axes.spines.right": False,
-    "mathtext.fontset": "dejavusans",
+    "mathtext.fontset": "stix",
 })
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
